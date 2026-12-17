@@ -1,0 +1,9 @@
+{
+  "categories": [
+    { "id": "General", "label": "General", "description": "Open category for all students." },
+    { "id": "OBC", "label": "OBC - Other Backward Classes", "description": "For students belonging to the OBC category." },
+    { "id": "SC", "label": "SC - Scheduled Caste", "description": "For students belonging to the SC category." },
+    { "id": "ST", "label": "ST - Scheduled Tribe", "description": "For students belonging to the ST category." },
+    { "id": "EWS", "label": "EWS - Economically Weaker Section", "description": "For students from economically weaker sections." }
+  ]
+}
